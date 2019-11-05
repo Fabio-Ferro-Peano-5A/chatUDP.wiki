@@ -8,6 +8,6 @@ La realizzazione di una Chat UDP permette la simulare una chat di gruppo attrave
 La connessione tra client e server viene stabilita attraverso l'utilizzo di un socket, cioè un canale che permette la comunicazione su una rete.
 ### CLIENT
 Il client si connette alla porta di un server tramite un indirizzo IP, dopo la connessione, altri client inviano al server dei messaggi che verranno poi ricevuti dal client mettendosi in ascolto.
-La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un buffer di byte), permette l'invio di essi.
+La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un buffer di byte), che permette l'invio di essi.
 
 
