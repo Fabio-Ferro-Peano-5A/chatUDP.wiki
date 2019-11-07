@@ -11,5 +11,7 @@ Il client si connette alla porta di un server tramite un indirizzo IP, dopo la c
 La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un buffer di byte), che permette l'invio di essi.
 ### SERVER
 Il server accetta la richiesta di connessione inviata tempo prima dal client.
-
+## Teoria
+Un **client** è una componente hardware o software che permette lo scambio di dati attraverso una connessione con un server.
+Un **server** è una componente hardware o software che fornisce i dati al client attraverso la connessione ad una rete.
 
