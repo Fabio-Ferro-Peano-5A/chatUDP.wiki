@@ -9,5 +9,7 @@ La connessione tra client e server viene stabilita attraverso l'utilizzo di un s
 ### CLIENT
 Il client si connette alla porta di un server tramite un indirizzo IP, dopo la connessione, altri client inviano al server dei messaggi che verranno poi ricevuti dal client mettendosi in ascolto.
 La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un buffer di byte), che permette l'invio di essi.
+### SERVER
+Il server accetta la richiesta di connessione inviata tempo prima dal client.
 
 
