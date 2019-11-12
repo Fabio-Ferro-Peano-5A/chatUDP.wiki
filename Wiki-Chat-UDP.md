@@ -15,4 +15,7 @@ Il server accetta la richiesta di connessione inviata tempo prima dal client.
 Un **client** è una componente hardware o software che permette lo scambio di dati attraverso una connessione con un server.
 
 Un **server** è una componente hardware o software che fornisce i dati al client attraverso la connessione ad una rete.
-
+Il **protocollo UDP**(User Datagram Protocol) permette la trasmissione di messaggi chiamati **datagram** tra applicazioni software in esecuzione su computer diversi interconnessi in una rete LAN.
+Insieme ad esso esiste un altro protocollo denominato **TCP**(Trasmission Control Protocol) entrambi di livello trasporto, questo protocollo permette una connessione di un processo client ad un processo server in esecuzione su computer diversi interconnessi in una rete LAN.
+il **Datagram** è un pacchetto le cui informazioni sono indipendenti dagli altri pacchetti di uno stesso computer di provenienza.
+Il **Socket** permette la comunicazione e l'invio o la ricezione di dati tra un programma client e un programma server su una rete.
