@@ -26,3 +26,4 @@ Insieme ad esso esiste un altro protocollo denominato **TCP**(Trasmission Contro
 il **Datagram** è un pacchetto le cui informazioni sono indipendenti dagli altri pacchetti di uno stesso computer di provenienza.
 Il **Socket** è un oggetto software che permette la comunicazione, l'invio e la ricezione di dati tra un programma client e un programma server su una rete. Di solito quando ne apriamo uno, il socket invia una richiesta al sistema operativo che lo gestisce.
 Un **Thread** è un processo che viene suddiviso in due o in più parti per essere successivamente lavorato meglio.
+Un **Interfaccia Grafica** è un tipo di interfaccia utente che consente l'interazione  fra l'essere umano e la macchina,  utilizzando rappresentazioni grafiche piuttosto che utilizzando i comandi tipici di un'interfaccia a riga di comando.
