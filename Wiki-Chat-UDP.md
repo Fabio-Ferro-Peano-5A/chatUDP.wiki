@@ -1,11 +1,10 @@
 ##  Cosa si vuole realizzare?
 ***
  
-La realizzazione di una Chat UDP permette la simulare di una chat di gruppo che potrà essere visualizzata tramite un interfaccia grafica, attraverso il collegamento su un server, i cui utenti, possono scambiarsi i messaggi.
+La realizzazione di una Chat UDP permette la simulazione di una chat di gruppo che potrà essere visualizzata tramite un interfaccia grafica, attraverso il collegamento su un server, i cui utenti, possono scambiarsi i messaggi.
 ## Modifiche richieste allo studente:
-
 ***
-1. Modificare Client per richiedere all'utente un "user name" affinche' possa essere inviato al server insieme ai messaggi.
+1. Modificare Client per richiedere all'utente un "user name" affinché possa essere inviato al server insieme ai messaggi.
 2. Modificare il Client per dare una interfaccia grafica all'utente.
 3. Modificare il Server per inviare gli ultimi 10 messaggi della CHAT e quindi la lista degli utenti collegati alla chat quando un nuovo utente si collega per la prima volta.
 ## Funzionamento
