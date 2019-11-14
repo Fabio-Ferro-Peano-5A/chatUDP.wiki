@@ -10,7 +10,7 @@ La realizzazione di una Chat UDP permette la simulazione di una chat di gruppo c
 ## Funzionamento
 
 ***
-La connessione tra client e server viene stabilita attraverso l'utilizzo di un socket, cioè un canale che permette la comunicazione su una rete.
+La connessione tra client e server viene stabilita attraverso l'utilizzo di un socket, cioè un canale che permette la comunicazione su una rete, quindi avverrà subito la creazione del server, successivamente utilizzando il metodo **multi-threading** più utenti potranno accedere al server, dove essi saranno di grado di comunicare e scambiarsi i messaggi con altri utenti.
 ### CLIENT
 
 ***
