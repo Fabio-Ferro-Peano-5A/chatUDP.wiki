@@ -23,7 +23,7 @@ Un **client** è una componente hardware o software che permette lo scambio di d
 Un **server** è una componente hardware o software che fornisce i dati al client attraverso la connessione ad una rete, quando riceve un messaggio,esso viene inoltrato a tutti gli utenti presenti nella chat.
 Il **protocollo UDP**(User Datagram Protocol) permette la trasmissione di messaggi denominati **datagram** tra applicazioni software in esecuzione su computer diversi interconnessi in una rete LAN.
 Insieme ad esso esiste un altro protocollo denominato **TCP**(Trasmission Control Protocol) entrambi di livello trasporto, questo protocollo permette una connessione di un processo client ad un processo server in esecuzione su computer diversi interconnessi in una rete LAN.
-il **Datagram** è un pacchetto le cui informazioni sono indipendenti dagli altri pacchetti di uno stesso computer di provenienza.
+Il **Datagram** è un pacchetto le cui informazioni sono indipendenti dagli altri pacchetti di uno stesso computer di provenienza.
 Il **Socket** è un oggetto software che permette la comunicazione, l'invio e la ricezione di dati tra un programma client e un programma server su una rete. Di solito quando ne apriamo uno, il socket invia una richiesta al sistema operativo che lo gestisce.
 Un **Thread** è un processo che viene suddiviso in due o in più parti per essere successivamente lavorato meglio.
-Un **Interfaccia Grafica** è un tipo di interfaccia utente che consente l'interazione  fra l'essere umano e la macchina,  utilizzando rappresentazioni grafiche piuttosto che utilizzando i comandi tipici di un'interfaccia a riga di comando.
+Un **Interfaccia Grafica** è un tipo di interfaccia grafica che consente  fra l'essere umano e la macchina,  utilizzando rappresentazioni grafiche piuttosto che utilizzando i comandi tipici di un'interfaccia a riga di comando.
