@@ -13,7 +13,7 @@ Per visualizzare gli ultimi 10 messaggi che sono stati inviati tempo prima dai v
 ### CLIENT
 ***
 Il client si connette alla porta di un server tramite un indirizzo IP, dopo la connessione, altri client inviano al server dei messaggi che verranno poi ricevuti dal client mettendosi in ascolto.
-La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un buffer di byte), che permette l'invio di essi.
+La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un buffer di byte), che permette l'invio di essi. Utilizzando anche due Thread( **SendUserInputServer** e **ReceiveFromServerAndPrint** )
 ### SERVER
 ***
 Il server accetta la richiesta di connessione inviata tempo prima dal client e appena riceve un messaggio lo emette in output.
