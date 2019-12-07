@@ -18,14 +18,19 @@ La ricezione dei messaggi avviene,grazie ad un DatagramPacket(con all'interno un
 ***
 Il server accetta la richiesta di connessione inviata tempo prima dal client e appena riceve un messaggio lo emette in output.
 ## CLASSI UTILIZZATE
-InetAddress - è una classe necessaria per la rappresentazione di un indirizzo IP.
-DatagramSocket - è una classe che permette la creazione di un Socket, necessario per creare un canale di comunicazione in cui inviare e ricevere pacchetti.
-Thread - classe che permette di gestire contemporaneamente più processi.
-DatagramPacket - classe che permette la creazione di pacchetti da inviare o ricevere.
-Scanner - classe per prendere gli input da tastiera inseriti dagli utenti.
-HashMap - Tabella, Struttura dati che viene utilizzata in questo caso, per salvare la coppia indirizzo IP, Porta di ciascun client connesso.
-LinkedList - Struttura dati utilizzata per salvare gli ultimi 10 messaggi della chat.
-Clients - classe per la gestione semplificata degli indirizzi IP e delle porte dei clients. Viene utilizzata per la creazione dei ClientID necessari per spedire i pacchetti a tutti i client connessi e per essere a conoscenza di quali sono i clients connessi al server.
+***
+* InetAddress - è una classe necessaria per la rappresentazione di un indirizzo IP.
+* DatagramSocket - è una classe che permette la creazione di un Socket, necessario per creare un canale di comunicazione 
+  in cui inviare e ricevere pacchetti.
+* Thread - è una classe che permette di gestire contemporaneamente più processi.
+* DatagramPacket - è una classe che permette la creazione di pacchetti da inviare o ricevere.
+* Scanner - è una classe per prendere gli input da tastiera inseriti dagli utenti.
+* HashMap - è una Tabella, Struttura dati che viene utilizzata in questo caso, per salvare la coppia indirizzo IP, Porta 
+  di ciascun client connesso.
+* LinkedList - è una struttura dati utilizzata per salvare gli ultimi 10 messaggi della chat.
+* Clients - è una classe per la gestione semplificata degli indirizzi IP e delle porte dei clients. Viene utilizzata per 
+  la creazione dei ClientID necessari per spedire i pacchetti a tutti i client connessi e per essere a conoscenza di quali 
+  sono i clients connessi al server.
 ## Teoria
 ***
 Un **client** è una componente hardware o software che permette lo scambio di dati attraverso una connessione con un server.
