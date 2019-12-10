@@ -40,5 +40,5 @@ Insieme ad esso esiste un altro protocollo denominato **TCP**(Trasmission Contro
 Il **Datagram** è un pacchetto le cui informazioni sono indipendenti dagli altri pacchetti di uno stesso computer di provenienza, ed è lungo 65535 byte.
 Si utilizza il **DatagramSocket** per i socket e, si utilizza il **DatagramPacke**t per i pacchetti.
 Il **Socket** è un oggetto software che permette la comunicazione, l'invio e la ricezione di dati tra un programma client e un programma server su una rete. Di solito quando ne apriamo uno, il socket invia una richiesta al sistema operativo che lo gestisce.
-Un **Thread** è un processo che viene suddiviso in due o in più parti per essere successivamente lavorato meglio.
+Un **Thread** è un sotto processo che viene suddiviso in due o in più parti, i vari Thread vengono poi eseguiti contemporaneamente.
 Un **Interfaccia Grafica** acronimo di Graphical User Interface, indica una qualsiasi interfaccia utente che utilizzi elementi grafici per permettere l'accesso ai servizi forniti da un'applicazione o da un sistema operativo e la comunicazione di dati.
