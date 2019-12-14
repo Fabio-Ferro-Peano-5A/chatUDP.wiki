@@ -35,10 +35,10 @@ Il server accetta la richiesta di connessione inviata tempo prima dal client e a
 ***
 Un **client** è una componente hardware o software che permette lo scambio di dati attraverso una connessione con un server.
 Un **server** è una componente hardware o software che fornisce i dati al client attraverso la connessione ad una rete, quando riceve un messaggio,esso viene inoltrato a tutti gli utenti presenti nella chat.
-Il **protocollo UDP**(User Datagram Protocol) permette la trasmissione di messaggi denominati **datagram** tra applicazioni software in esecuzione su computer diversi interconnessi in una rete LAN.
-Insieme ad esso esiste un altro protocollo denominato **TCP**(Trasmission Control Protocol) entrambi di livello trasporto, questo protocollo permette una connessione di un processo client ad un processo server in esecuzione su computer diversi interconnessi in una rete LAN.
+Il **protocollo UDP**(User Datagram Protocol) permette la trasmissione di messaggi denominati **datagram** tra applicazioni software in esecuzione su computer diversi interconnessi in una rete internet.
+Insieme ad esso esiste un altro protocollo denominato **TCP**(Trasmission Control Protocol) entrambi di livello trasporto, questo protocollo permette una connessione di un processo client ad un processo server in esecuzione su computer diversi interconnessi in una rete internet.
 Il **Datagram** è un pacchetto le cui informazioni sono indipendenti dagli altri pacchetti di uno stesso computer di provenienza, ed è lungo 65535 byte.
-Si utilizza il **DatagramSocket** per i socket e, si utilizza il **DatagramPacke**t per i pacchetti.
-Il **Socket** è un oggetto software che permette la comunicazione, l'invio e la ricezione di dati tra un programma client e un programma server su una rete. Di solito quando ne apriamo uno, il socket invia una richiesta al sistema operativo che lo gestisce.
+Si utilizza il **DatagramSocket** per i socket e, si utilizza il **DatagramPacket** per i pacchetti.
+Il **Socket** è un oggetto software che permette la comunicazione, l'invio e la ricezione di dati tra un programma client e un programma server su una rete. Di solito quando ne apriamo uno, nel socket sono memorizzati i dati ne del destinatario ne del mittente e successivamente invia una richiesta al sistema operativo che lo gestisce.
 Un **Thread** è un sotto processo che viene suddiviso in due o in più parti, i vari Thread vengono poi eseguiti contemporaneamente.
 Un **Interfaccia Grafica** acronimo di Graphical User Interface, indica una qualsiasi interfaccia utente che utilizzi elementi grafici per permettere l'accesso ai servizi forniti da un'applicazione o da un sistema operativo e la comunicazione di dati.
