@@ -10,6 +10,7 @@ La realizzazione di una Chat UDP permette la simulazione di una chat di gruppo c
 ***
 La connessione tra client e server verrà stabilita attraverso l'utilizzo di un socket, cioè un canale che permette la comunicazione su una rete, quindi avverrà subito la creazione del server, successivamente utilizzando il metodo **multi-threading** più utenti potranno accedere al server, dove essi saranno di grado di comunicare e scambiarsi i messaggi fra di loro.
 Per visualizzare gli ultimi 10 messaggi che sono stati inviati tempo prima dai vari utenti ho creato una **arraylist** che li salva.
+Abbiamo utilizzato la porta 1077 per il trasferimento dei file con il protocollo UDP.
 ### CLIENT
 ***
 Il client si connette alla porta di un server tramite un indirizzo IP, dopo la connessione, altri client inviano al server dei messaggi che verranno poi ricevuti dal client mettendosi in ascolto.
