@@ -46,3 +46,7 @@ Una **Variabile** rappresenta un'area di memoria, in essa viene memorizzato qual
 Nella dichiarazione delle variabili o costanti si procederà ad assegnare:
 * un nome alla variabile.
 * un tipo di dato, il quale permetterà al sistema di conoscere se la variabile memorizza una stringa o un numero.
+
+Le variabili possono essere **statiche**(o di classe).
+Per indicare che una variabile è statica nella dichiarazione si deve usare **static**.
+
