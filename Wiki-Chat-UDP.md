@@ -42,3 +42,7 @@ Si utilizza il **DatagramSocket** per i socket e, si utilizza il **DatagramPacke
 Il **Socket** è un oggetto software che permette la comunicazione, l'invio e la ricezione di dati tra un programma client e un programma server su una rete. Di solito quando ne apriamo uno, nel socket sono memorizzati i dati ne del destinatario ne del mittente e successivamente invia una richiesta al sistema operativo che lo gestisce.
 Un **Thread** è un sotto processo che viene suddiviso in due o in più parti, i vari Thread vengono poi eseguiti contemporaneamente.
 Un **Interfaccia Grafica** acronimo di Graphical User Interface, indica una qualsiasi interfaccia utente che utilizzi elementi grafici per permettere l'accesso ai servizi forniti da un'applicazione o da un sistema operativo e la comunicazione di dati.
+Una **Variabile** rappresenta un'area di memoria, in essa viene memorizzato qualsiasi valore acquisito dall'utente per mezzo della tastiera.
+Nella dichiarazione delle variabili o costanti si procederà ad assegnare:
+* un nome alla variabile.
+* un tipo di dato, il quale permetterà al sistema di conoscere se la variabile memorizza una stringa o un numero.
